@@ -1,0 +1,6 @@
+comment = 'mihou (台灣獼猴): URL/UTM Attribution, Domain/User-Agent Parsing & Snowflake/ULID/UUIDv7 Decoding'
+default_version = '@CARGO_VERSION@'
+module_pathname = '$libdir/mihou'
+relocatable = false
+superuser = true
+trusted = true

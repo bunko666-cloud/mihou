@@ -1,0 +1,16 @@
+BEGIN
+SET
+SET
+psql:/workspace/2026/12/20/mihou/tests/verify.sql:8: NOTICE:  extension "mihou" already exists, skipping
+CREATE EXTENSION
+psql:/workspace/2026/12/20/mihou/tests/verify.sql:458: NOTICE:  DO_BLOCK_PASSED: 32 assertion suites passed
+DO
+CREATE TABLE
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+INSERT 0 3
+psql:/workspace/2026/12/20/mihou/tests/verify.sql:534: NOTICE:  GROUP_E_PASSED: 4 suites passed
+DO
+ROLLBACK

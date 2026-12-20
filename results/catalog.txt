@@ -1,0 +1,21 @@
+CREATE EXTENSION
+         proname         | provolatile | proparallel | proisstrict |              args               | returns 
+-------------------------+-------------+-------------+-------------+---------------------------------+---------
+ mihou_domain_is_tw      | i           | s           | t           | host text                       | boolean
+ mihou_domain_parse      | i           | s           | t           | host text                       | jsonb
+ mihou_id_type           | i           | s           | t           | val text                        | text
+ mihou_query_params      | i           | s           | t           | url text                        | jsonb
+ mihou_referrer_classify | i           | s           | t           | referrer text, landing_url text | jsonb
+ mihou_snowflake_decode  | i           | s           | t           | id bigint, epoch_ms bigint      | jsonb
+ mihou_ua_device_type    | i           | s           | t           | ua text                         | text
+ mihou_ua_is_bot         | i           | s           | t           | ua text                         | boolean
+ mihou_ua_parse          | i           | s           | t           | ua text                         | jsonb
+ mihou_ulid_decode       | i           | s           | t           | ulid text                       | jsonb
+ mihou_url_normalize     | i           | s           | t           | url text                        | text
+ mihou_url_parse         | i           | s           | t           | url text                        | jsonb
+ mihou_utm_parse         | i           | s           | t           | url text                        | jsonb
+ mihou_utm_source_group  | i           | s           | t           | source text, medium text        | text
+ mihou_uuid_version      | i           | s           | t           | id uuid                         | integer
+ mihou_uuidv7_decode     | i           | s           | t           | id uuid                         | jsonb
+(16 rows)
+
